@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@400;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#2563eb",
+                        "on-secondary-container": "#54647a",
+                        "tertiary": "#943700",
+                        "on-background": "#191c1e",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#0053db",
+                        "on-secondary-fixed": "#0b1c30",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "tertiary-fixed-dim": "#ffb596",
+                        "primary-fixed": "#dbe1ff",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#d0e1fb",
+                        "on-tertiary-fixed": "#360f00",
+                        "background": "#f7f9fb",
+                        "primary": "#004ac6",
+                        "secondary-fixed": "#d3e4fe",
+                        "on-tertiary-container": "#ffede6",
+                        "surface-bright": "#f7f9fb",
+                        "surface-container-low": "#f2f4f6",
+                        "surface-container-high": "#e6e8ea",
+                        "tertiary-container": "#bc4800",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#434655",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "inverse-primary": "#b4c5ff",
+                        "outline": "#737686",
+                        "surface-container": "#eceef0",
+                        "inverse-on-surface": "#eff1f3",
+                        "secondary": "#505f76",
+                        "on-error-container": "#93000a",
+                        "surface": "#f7f9fb",
+                        "inverse-surface": "#2d3133",
+                        "on-secondary": "#ffffff",
+                        "on-surface": "#191c1e",
+                        "surface-dim": "#d8dadc",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "on-tertiary-fixed-variant": "#7d2d00",
+                        "on-primary-fixed": "#00174b",
+                        "surface-container-highest": "#e0e3e5",
+                        "tertiary-fixed": "#ffdbcd",
+                        "surface-variant": "#e0e3e5",
+                        "on-primary-container": "#eeefff",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#c3c6d7",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "base": "4px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "xl": "32px",
+                        "gutter": "20px",
+                        "container-margin": "32px"
+                    },
+                    "fontFamily": {
+                        "h1": ["Manrope"],
+                        "label-xs": ["Inter"],
+                        "h2": ["Manrope"],
+                        "h3": ["Manrope"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "h1": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-xs": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "h2": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "h3": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- TopAppBar -->
+<header class="bg-surface-container-lowest dark:bg-surface-dim flex flex-row-reverse justify-between items-center w-full px-lg h-16 z-50 fixed top-0 border-b border-outline-variant dark:border-outline">
+<div class="flex items-center gap-md">
+<span class="font-h2 text-h2 font-bold text-primary dark:text-primary-fixed">Smart Assign AI</span>
+</div>
+<div class="hidden md:flex flex-row-reverse gap-xl items-center h-full">
+<nav class="flex flex-row-reverse gap-lg h-full items-center">
+<a class="font-label-md text-label-md transition-colors text-on-surface-variant dark:text-on-secondary-container hover:bg-surface-container-high h-full flex items-center px-sm" href="#">לוח בקרה</a>
+<a class="font-label-md text-label-md transition-colors text-primary dark:text-primary-fixed font-bold border-b-2 border-primary h-full flex items-center px-sm" href="#">הגדרת אירוע</a>
+<a class="font-label-md text-label-md transition-colors text-on-surface-variant dark:text-on-secondary-container hover:bg-surface-container-high h-full flex items-center px-sm" href="#">ניהול חריגים</a>
+<a class="font-label-md text-label-md transition-colors text-on-surface-variant dark:text-on-secondary-container hover:bg-surface-container-high h-full flex items-center px-sm" href="#">ספריית משתתפים</a>
+</nav>
+</div>
+<div class="flex items-center gap-md flex-row-reverse">
+<button class="material-symbols-outlined text-on-surface-variant p-xs rounded-full hover:bg-surface-container-high transition-colors" data-icon="notifications">notifications</button>
+<button class="material-symbols-outlined text-on-surface-variant p-xs rounded-full hover:bg-surface-container-high transition-colors" data-icon="settings">settings</button>
+<div class="h-8 w-px bg-outline-variant mx-sm"></div>
+<button class="bg-primary text-on-primary px-md py-xs rounded-lg font-label-md transition-opacity active:opacity-80">התנתק</button>
+</div>
+</header>
+<!-- SideNavBar -->
+<aside class="fixed right-0 top-0 h-full flex flex-col z-40 hidden md:flex bg-surface-container-low dark:bg-surface-container border-l border-outline-variant dark:border-outline w-64 shadow-sm pt-20">
+<div class="px-lg mb-lg">
+<div class="flex items-center gap-md flex-row-reverse mb-sm">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary" data-icon="smart_toy">smart_toy</span>
+</div>
+<div>
+<p class="font-h3 text-h3 font-black text-primary">ניהול משימות</p>
+<p class="font-body-sm text-body-sm text-secondary">מבוסס AI</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 px-md space-y-sm">
+<a class="flex flex-row-reverse items-center gap-md text-secondary dark:text-secondary-fixed-dim px-md py-sm rounded-lg hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-md text-label-md">לוח בקרה</span>
+</a>
+<a class="flex flex-row-reverse items-center gap-md bg-secondary-container text-on-secondary-container dark:bg-primary-container dark:text-on-primary-container rounded-lg px-md py-sm scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="event_note">event_note</span>
+<span class="font-label-md text-label-md">הגדרת אירוע</span>
+</a>
+<a class="flex flex-row-reverse items-center gap-md text-secondary dark:text-secondary-fixed-dim px-md py-sm rounded-lg hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="warning">warning</span>
+<span class="font-label-md text-label-md">ניהול חריגים</span>
+</a>
+<a class="flex flex-row-reverse items-center gap-md text-secondary dark:text-secondary-fixed-dim px-md py-sm rounded-lg hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-label-md text-label-md">ספריית משתתפים</span>
+</a>
+</nav>
+<div class="p-md mt-auto border-t border-outline-variant">
+<button class="w-full bg-primary text-on-primary py-sm rounded-xl font-label-md flex items-center justify-center gap-sm mb-lg">
+<span class="material-symbols-outlined text-[20px]" data-icon="add_task">add_task</span>
+                הקצאה משימות
+            </button>
+<div class="space-y-xs">
+<a class="flex flex-row-reverse items-center gap-md text-secondary px-md py-sm rounded-lg hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="font-label-md text-label-md">עזרה</span>
+</a>
+<a class="flex flex-row-reverse items-center gap-md text-secondary px-md py-sm rounded-lg hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-md text-label-md">הגדרות</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="md:pr-64 pt-24 pb-20 px-gutter min-h-screen">
+<div class="max-w-6xl mx-auto">
+<div class="flex flex-col lg:flex-row-reverse gap-lg">
+<!-- Left Sidebar: Fairness Rule Logic -->
+<div class="w-full lg:w-1/3 flex flex-col gap-lg">
+<section class="bg-primary-container text-on-primary-container p-lg rounded-xl shadow-sm border border-outline-variant">
+<div class="flex items-center gap-md flex-row-reverse mb-md">
+<span class="material-symbols-outlined text-h2" data-icon="balance">balance</span>
+<h2 class="font-h3 text-h3">עקרון ההוגנות R1</h2>
+</div>
+<p class="font-body-md text-body-md leading-relaxed mb-lg">
+                            האלגוריתם שלנו מבטיח חלוקה צודקת של עומסים לאורך זמן.
+                        </p>
+<div class="bg-white/10 p-md rounded-lg border border-white/20">
+<p class="font-label-md text-label-md mb-xs">איך זה עובד?</p>
+<p class="font-body-sm text-body-sm italic">
+                                "משתתפים שביצעו משימות קשות בעבר יקבלו עדיפות למשימות קלות בסבב הנוכחי."
+                            </p>
+</div>
+<div class="mt-lg flex justify-center">
+<img class="w-full h-32 object-cover rounded-lg border border-white/10" data-alt="A modern, clean technical diagram showing a balance scale where heavy task cubes on one side are offset by light task spheres on the other. The background is a soft blue with glowing data nodes, illustrating an AI fairness algorithm. The style is professional corporate with high-end digital rendering and soft ambient lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2FD44mEO0ALPPcYe60OgcaSaThET9V-jOjbSbgo_Uuga4GQzFLhpv9tStjAbrtop2FL2Qh8KztZNBGgBwTN8f93YN5fgibB6GjsKmuobRM8UZNCo4KV-i2RWu4R_k0jJjDZ-LWc-j4SCHDyRH1K0DKJjQmL2f32zIw3BoSo-LxS2i1YbK1ffWzkgiifoVOtPa8dmx83lqTgPZKjJZp8AFnSGo1LSayoMlyYios9bm0QUoQTfTtlTKqFCHgTwTBffelYLSqbLRG5c"/>
+</div>
+</section>
+<section class="bg-surface-container-lowest p-lg rounded-xl border border-outline-variant">
+<h3 class="font-h3 text-h3 mb-md flex items-center gap-sm flex-row-reverse">
+<span class="material-symbols-outlined text-secondary" data-icon="history">history</span>
+                            סיכום הקצאות אחרונות
+                        </h3>
+<div class="space-y-md">
+<div class="flex justify-between items-center flex-row-reverse">
+<span class="font-body-sm text-body-sm">עומס ממוצע</span>
+<span class="bg-secondary-container text-on-secondary-container px-sm py-xs rounded font-label-xs">4.2/5</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full" style="width: 84%"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                                המערכת זיהתה 4 משתתפים הזכאים להקלה ברמת הקושי.
+                            </p>
+</div>
+</section>
+</div>
+<!-- Right Canvas: Event Setup Form & Tasks -->
+<div class="flex-1 flex flex-col gap-lg">
+<!-- Event General Details -->
+<div class="bg-surface-container-lowest p-xl rounded-xl border border-outline-variant shadow-sm">
+<h1 class="font-h1 text-h1 mb-lg text-primary">הגדרת אירוע חדש</h1>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<div class="flex flex-col gap-sm">
+<label class="font-label-md text-label-md text-on-surface-variant">שם האירוע</label>
+<input class="bg-background border border-outline-variant rounded-lg p-md focus:ring-2 focus:ring-primary focus:border-transparent outline-none font-body-md" placeholder="למשל: כנס טכנולוגי שנתי 2024" type="text"/>
+</div>
+<div class="flex flex-col gap-sm">
+<label class="font-label-md text-label-md text-on-surface-variant">תאריך האירוע</label>
+<div class="relative">
+<input class="w-full bg-background border border-outline-variant rounded-lg p-md focus:ring-2 focus:ring-primary focus:border-transparent outline-none font-body-md" type="date"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Dynamic Task List -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm overflow-hidden">
+<div class="p-lg border-b border-outline-variant flex justify-between items-center flex-row-reverse">
+<h2 class="font-h2 text-h2">רשימת משימות</h2>
+<button class="flex items-center gap-xs text-primary font-label-md hover:bg-secondary-container px-md py-sm rounded-lg transition-colors">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+                                הוסף משימה
+                            </button>
+</div>
+<div class="p-md space-y-md">
+<!-- Task Row 1 -->
+<div class="flex items-center gap-md p-md bg-background rounded-lg border border-outline-variant hover:border-primary transition-colors flex-row-reverse">
+<div class="flex-1">
+<input class="w-full bg-transparent border-none font-label-md focus:ring-0" type="text" value="ניהול עמדת רישום כניסה"/>
+</div>
+<div class="flex items-center gap-sm border-r border-outline-variant pr-md">
+<span class="font-label-xs text-label-xs text-on-surface-variant">דרגת קושי:</span>
+<div class="flex gap-xs flex-row-reverse">
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-outline-variant" data-icon="star">star</span>
+<span class="material-symbols-outlined text-outline-variant" data-icon="star">star</span>
+</div>
+</div>
+<button class="material-symbols-outlined text-error p-xs hover:bg-error-container rounded-full transition-colors" data-icon="delete">delete</button>
+</div>
+<!-- Task Row 2 -->
+<div class="flex items-center gap-md p-md bg-background rounded-lg border border-outline-variant hover:border-primary transition-colors flex-row-reverse">
+<div class="flex-1">
+<input class="w-full bg-transparent border-none font-label-md focus:ring-0" type="text" value="תיאום לוגיסטיקה מול ספקים"/>
+</div>
+<div class="flex items-center gap-sm border-r border-outline-variant pr-md">
+<span class="font-label-xs text-label-xs text-on-surface-variant">דרגת קושי:</span>
+<div class="flex gap-xs flex-row-reverse">
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" data-weight="fill">star</span>
+</div>
+</div>
+<button class="material-symbols-outlined text-error p-xs hover:bg-error-container rounded-full transition-colors" data-icon="delete">delete</button>
+</div>
+<!-- Task Row 3 (Empty State for typing) -->
+<div class="flex items-center gap-md p-md bg-surface-container-low rounded-lg border border-dashed border-outline hover:border-primary transition-colors flex-row-reverse">
+<div class="flex-1">
+<input class="w-full bg-transparent border-none font-label-md focus:ring-0 italic text-on-surface-variant" placeholder="הקלד שם משימה חדשה..." type="text"/>
+</div>
+<div class="flex items-center gap-sm border-r border-outline-variant pr-md opacity-50">
+<span class="font-label-xs text-label-xs">דרגת קושי:</span>
+<div class="flex gap-xs flex-row-reverse">
+<span class="material-symbols-outlined" data-icon="star">star</span>
+<span class="material-symbols-outlined" data-icon="star">star</span>
+<span class="material-symbols-outlined" data-icon="star">star</span>
+<span class="material-symbols-outlined" data-icon="star">star</span>
+<span class="material-symbols-outlined" data-icon="star">star</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Action -->
+<div class="p-lg bg-surface-container-high flex flex-col items-center gap-md border-t border-outline-variant">
+<button class="bg-primary hover:bg-primary-container text-on-primary text-h3 font-h3 px-xl py-lg rounded-xl shadow-lg flex items-center gap-md transition-all active:scale-95 group">
+<span class="material-symbols-outlined text-[32px] group-hover:rotate-12 transition-transform" data-icon="auto_awesome">auto_awesome</span>
+                                הפעל הקצאה אוטומטית
+                            </button>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center max-w-sm">
+                                לחיצה על הכפתור תפעיל את המודל החכם לשיבוץ משתתפים תוך התחשבות בהיסטוריית העומסים.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 px-md bg-surface dark:bg-inverse-surface md:hidden shadow-lg border-t border-outline-variant rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-secondary-container dark:text-secondary-fixed-dim active:bg-secondary-container/50 py-xs px-md transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+<span class="font-label-xs text-label-xs">משימות</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-bold active:bg-secondary-container/50 py-xs px-md transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="event_note">event_note</span>
+<span class="font-label-xs text-label-xs">הגדרות</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-container dark:text-secondary-fixed-dim active:bg-secondary-container/50 py-xs px-md transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-xs text-label-xs">פרופיל</span>
+</a>
+</nav>
+</body></html>

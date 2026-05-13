@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#2563eb",
+                    "on-secondary-container": "#54647a",
+                    "tertiary": "#943700",
+                    "on-background": "#191c1e",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#0053db",
+                    "on-secondary-fixed": "#0b1c30",
+                    "primary-fixed-dim": "#b4c5ff",
+                    "tertiary-fixed-dim": "#ffb596",
+                    "primary-fixed": "#dbe1ff",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#d0e1fb",
+                    "on-tertiary-fixed": "#360f00",
+                    "background": "#f7f9fb",
+                    "primary": "#004ac6",
+                    "secondary-fixed": "#d3e4fe",
+                    "on-tertiary-container": "#ffede6",
+                    "surface-bright": "#f7f9fb",
+                    "surface-container-low": "#f2f4f6",
+                    "surface-container-high": "#e6e8ea",
+                    "tertiary-container": "#bc4800",
+                    "on-tertiary": "#ffffff",
+                    "on-surface-variant": "#434655",
+                    "on-secondary-fixed-variant": "#38485d",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#b7c8e1",
+                    "inverse-primary": "#b4c5ff",
+                    "outline": "#737686",
+                    "surface-container": "#eceef0",
+                    "inverse-on-surface": "#eff1f3",
+                    "secondary": "#505f76",
+                    "on-error-container": "#93000a",
+                    "surface": "#f7f9fb",
+                    "inverse-surface": "#2d3133",
+                    "on-secondary": "#ffffff",
+                    "on-surface": "#191c1e",
+                    "surface-dim": "#d8dadc",
+                    "on-primary-fixed-variant": "#003ea8",
+                    "on-tertiary-fixed-variant": "#7d2d00",
+                    "on-primary-fixed": "#00174b",
+                    "surface-container-highest": "#e0e3e5",
+                    "tertiary-fixed": "#ffdbcd",
+                    "surface-variant": "#e0e3e5",
+                    "on-primary-container": "#eeefff",
+                    "surface-container-lowest": "#ffffff",
+                    "outline-variant": "#c3c6d7",
+                    "on-error": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "base": "4px",
+                    "sm": "8px",
+                    "md": "16px",
+                    "lg": "24px",
+                    "xl": "32px",
+                    "gutter": "20px",
+                    "container-margin": "32px"
+            },
+            "fontFamily": {
+                    "h1": ["Manrope"],
+                    "label-xs": ["Inter"],
+                    "h2": ["Manrope"],
+                    "h3": ["Manrope"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "h1": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-xs": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "h2": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "h3": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f7f9fb;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- Top AppBar - Following JSON Structure -->
+<header class="bg-surface-container-lowest flex flex-row-reverse justify-between items-center w-full px-lg h-16 z-50 border-b border-outline-variant fixed top-0">
+<div class="flex items-center gap-md">
+<span class="font-h2 text-h2 font-bold text-primary">Smart Assign AI</span>
+</div>
+<div class="flex flex-row-reverse items-center gap-sm">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="notifications">notifications</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="settings">settings</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-24 px-md max-w-md mx-auto">
+<!-- Greeting Section -->
+<section class="mb-lg text-right">
+<h1 class="font-h1 text-h1 text-primary mb-xs">שלום יובל!</h1>
+<p class="font-body-lg text-secondary">יש לך משימה חדשה שממתינה לאישורך במערכת.</p>
+</section>
+<!-- Main Task Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm overflow-hidden mb-lg">
+<div class="relative h-40">
+<img class="w-full h-full object-cover" data-alt="A professional corporate setting featuring a high-tech office environment with clean lines, soft natural lighting, and a palette of blues and greys. The scene shows a collaborative workspace with modern furniture and digital screens, representing an efficient and organized task management atmosphere. The mood is calm, professional, and sophisticated, reflecting the reliability of the Smart Assign AI brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuChzlt_DTCpG2eG6y-ctLODwj_W6BzDIF6B4uRI6Roj9WrJ_tVlLmrK1clkReNC1xuS5P3wbnU8tyhk4UdRsAmWkVKygZFhm7ZP2dtgE7kGrFYWWTr1xYOteIrACNhZUds_ldIk3-hLU8Az8Mlp89xRX5QO6b9aOuzj7C6iEkrv-sSOcwHpkeYB4j9MG79xmMVbowAxDdv5hgf1extGGFX2I6C-yvQKbCc5WyWUYw8QPZUOJO6hCjX1H8kge5ww4Mz_U03qcOMM5IU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+<div class="absolute bottom-md right-md">
+<span class="bg-primary-container text-on-primary px-sm py-xs rounded text-label-md">דחוף</span>
+</div>
+</div>
+<div class="p-lg space-y-md">
+<div>
+<span class="font-label-xs text-secondary uppercase tracking-wider block mb-xs">שם המשימה</span>
+<h2 class="font-h3 text-h3 text-on-surface">אבטחת אירוע השקת מוצר - קומה 4</h2>
+</div>
+<div class="flex items-center gap-md py-sm border-y border-outline-variant/30">
+<div class="flex-1 text-right">
+<span class="font-label-xs text-secondary block">תאריך האירוע</span>
+<span class="font-body-md font-semibold text-on-surface">12 במאי, 2024</span>
+</div>
+<div class="w-px h-8 bg-outline-variant"></div>
+<div class="flex-1 text-right">
+<span class="font-label-xs text-secondary block">שעה</span>
+<span class="font-body-md font-semibold text-on-surface">18:00 - 22:00</span>
+</div>
+</div>
+<div>
+<span class="font-label-xs text-secondary block mb-sm">רמת קושי</span>
+<div class="flex flex-row-reverse gap-xs">
+<span class="material-symbols-outlined text-primary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-outline-variant" data-icon="star">star</span>
+<span class="mr-sm font-label-md text-on-surface">4 מתוך 5</span>
+</div>
+</div>
+<div class="bg-surface-container rounded-lg p-md">
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-secondary" data-icon="info">info</span>
+<p class="font-body-sm text-on-surface-variant leading-relaxed">
+                            המשימה כוללת ניהול כניסות וליווי אח"מים לאולם הכנסים המרכזי. יש להגיע בבגדי ייצוג מלאים כ-30 דקות לפני תחילת האירוע.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="space-y-sm">
+<button class="w-full bg-primary text-on-primary font-label-md py-md rounded-xl shadow-sm active:scale-95 duration-150 flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span>
+                אשר השתתפות
+            </button>
+<button class="w-full bg-surface-container-highest text-tertiary font-label-md py-md rounded-xl border border-outline-variant/30 active:scale-95 duration-150 flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined" data-icon="cancel">cancel</span>
+                דחה משימה
+            </button>
+</div>
+<!-- Contextual Help -->
+<p class="mt-lg text-center font-body-sm text-on-surface-variant">
+            סירוב למשימה יועבר לטיפול מנהל האירוע לצורך הקצאה מחדש.
+        </p>
+</main>
+<!-- BottomNavBar - Following JSON Structure -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 px-md bg-surface shadow-lg border-t border-outline-variant md:hidden rounded-t-xl">
+<!-- Active: Tasks (Closest match to "משימות") -->
+<a class="flex flex-col items-center justify-center text-primary font-bold active:bg-secondary-container/50 duration-100 scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="assignment" style="font-variation-settings: 'FILL' 1;">assignment</span>
+<span class="font-label-xs text-label-xs">משימות</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-container active:bg-secondary-container/50 duration-100" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+<span class="font-label-xs text-label-xs">הודעות</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-container active:bg-secondary-container/50 duration-100" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-xs text-label-xs">פרופיל</span>
+</a>
+</nav>
+</body></html>
